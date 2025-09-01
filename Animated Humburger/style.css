@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+}
+.hamburger {
+    width: 4rem;
+    height: 4rem;
+    display: flex;
+    background-color: red;
+    border-radius: 5px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+.top-bar, .middle-bar, .bottom-bar {
+    width: 80%;
+    height: 10px;
+    margin: 3px 0;
+    background-color: black;
+    transition: all 0.5s ease;
+}
+/* .hamburger:hover .top-bar {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger:hover .middle-bar {
+    opacity: 0;
+}
+.hamburger:hover .bottom-bar {
+    transform: rotate(-45deg) translate(5px, -5px);
+} */
+.hamburger.active .top-bar {
+    transform: rotate(45deg) translate(20px, 10px);
+}
+.hamburger.active .middle-bar {
+    opacity: 0;
+}
+.hamburger.active .bottom-bar {
+    transform: rotate(-45deg) translate(20px, -10px);
+}
